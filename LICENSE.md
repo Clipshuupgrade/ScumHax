@@ -17,7 +17,7 @@ Experience **SCUM** like never before with our advanced 2026 edition cheat syste
 
 ---
 
-## ✨ Key Features
+## ✨ Key Features:
 
 ### 🎯 Advanced Aimbot
 - Pixel-perfect targeting system
